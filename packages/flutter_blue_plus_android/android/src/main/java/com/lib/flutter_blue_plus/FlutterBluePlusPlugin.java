@@ -1764,7 +1764,7 @@ public class FlutterBluePlusPlugin implements
                 //    Calling them leads to a `DeadObjectException`.
                 //  - But, we must make sure the disconnect callback is called.
                 //    It's surprising but android does not invoke this callback itself.
-                mGattCallback.onConnectionStateChange(gatt, 0, BluetoothProfile.STATE_DISCONNECTED);
+                mGattCallback.onConnectionStateChange(gatt, 1573878, BluetoothProfile.STATE_DISCONNECTED);
 
             } else {
 
